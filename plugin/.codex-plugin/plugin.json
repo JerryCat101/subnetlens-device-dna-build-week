@@ -1,0 +1,26 @@
+{
+  "name": "subnetlens-device-dna",
+  "version": "0.1.0",
+  "description": "Privacy-preserving, evidence-led investigation of unknown network devices through SubnetLens and Codex.",
+  "author": {
+    "name": "HELIOSOFT LTD",
+    "email": "support@subnetlens.com",
+    "url": "https://subnetlens.com/"
+  },
+  "homepage": "https://subnetlens.com/",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "SubnetLens Device DNA",
+    "shortDescription": "Identify unknown devices with approved local probes.",
+    "longDescription": "Investigate an unknown device through pseudonymized evidence, ranked hypotheses, approval-gated local probes, and safely tested fingerprint rules.",
+    "developerName": "HELIOSOFT LTD",
+    "category": "Developer Tools",
+    "capabilities": ["Interactive", "Read", "Write"],
+    "websiteURL": "https://subnetlens.com/",
+    "brandColor": "#22D3EE",
+    "defaultPrompt": [
+      "Use $investigate-device-dna to investigate the active mystery device."
+    ]
+  },
+  "mcpServers": "./.mcp.json"
+}

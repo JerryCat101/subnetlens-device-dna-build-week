@@ -1,0 +1,411 @@
+.sidebar-item-v2.dna-nav-item {
+  position: relative;
+  overflow: hidden;
+  margin-bottom: 5px;
+  border: 1px solid rgba(167, 139, 250, 0.14);
+  color: #c4b5fd;
+  background: linear-gradient(120deg, rgba(124, 58, 237, 0.09), rgba(6, 182, 212, 0.025));
+}
+
+.sidebar-item-v2.dna-nav-item::after {
+  position: absolute;
+  right: 10px;
+  bottom: 0;
+  left: 10px;
+  height: 1px;
+  content: "";
+  background: linear-gradient(90deg, transparent, rgba(167, 139, 250, 0.55), rgba(34, 211, 238, 0.35), transparent);
+}
+
+.sidebar-item-v2.dna-nav-item.active {
+  border-color: rgba(167, 139, 250, 0.3);
+  color: white;
+  background: linear-gradient(120deg, rgba(124, 58, 237, 0.2), rgba(6, 182, 212, 0.07));
+  box-shadow: inset 0 0 24px rgba(124, 58, 237, 0.06);
+}
+
+.dna-edition-footer {
+  margin: 0 12px 12px;
+  padding: 8px 10px;
+  border: 1px solid rgba(167, 139, 250, 0.13);
+  border-radius: 10px;
+  color: #9f91cc;
+  background: linear-gradient(110deg, rgba(124, 58, 237, 0.06), rgba(8, 145, 178, 0.025));
+  font-size: 10px;
+  font-weight: 720;
+  letter-spacing: 0.09em;
+  text-align: center;
+  text-transform: uppercase;
+}
+.dna-edition-footer.is-collapsed {
+  margin-inline: 8px;
+  padding-inline: 4px;
+  letter-spacing: 0.05em;
+}
+
+
+/* Device DNA custom-edition chrome scale and interaction standards */
+.device-dna-edition-shell > header {
+  height: 50px !important;
+  min-height: 50px;
+  padding-inline: 18px !important;
+}
+.device-dna-edition-shell > header > div { gap: 10px; }
+.device-dna-edition-shell > header > div:first-child > div:first-child {
+  width: 26px !important;
+  height: 26px !important;
+  border-radius: 8px;
+  font-size: 12px !important;
+}
+.device-dna-edition-shell > header > div:first-child > span {
+  font-size: 15px !important;
+  line-height: 1.2;
+}
+.device-dna-edition-shell > header button:not([role="switch"]) {
+  min-width: 36px;
+  min-height: 36px;
+  border-radius: 10px;
+  transition:
+    transform 160ms cubic-bezier(0.16, 1, 0.3, 1),
+    color 160ms,
+    background-color 220ms,
+    border-color 220ms,
+    box-shadow 220ms;
+}
+.device-dna-edition-shell > header button:not([role="switch"]):hover { transform: translateY(-1px); }
+.device-dna-edition-shell > header button:not([role="switch"]):active { transform: scale(0.97); }
+.device-dna-edition-shell > header button:not([role="switch"]) > svg { width: 18px !important; height: 18px !important; }
+.device-dna-edition-shell > header button[title*="Build Week"] {
+  min-height: 32px;
+  padding: 0 11px !important;
+  border-radius: 999px;
+  font-size: 10px !important;
+  letter-spacing: 0.12em !important;
+}
+.device-dna-edition-shell > header button[data-testid="feedback-button"] {
+  position: static;
+  width: 36px;
+  height: 36px;
+  padding: 0 !important;
+}
+
+/* Live Mode uses its own geometry; generic header button rules must never
+   turn the switch track into a square control. */
+.device-dna-edition-shell > header .live-mode-badge {
+  gap: 0 !important;
+}
+
+.device-dna-edition-shell > header .live-mode-pro-chip {
+  margin-left: 8px;
+}
+
+.device-dna-edition-shell > header .live-mode-switch {
+  width: 48px !important;
+  min-width: 48px !important;
+  height: 28px !important;
+  min-height: 28px !important;
+  margin-left: 8px;
+  padding: 0 !important;
+  overflow: hidden;
+  appearance: none;
+  border: 1px solid rgba(100, 116, 139, 0.62);
+  border-radius: 999px !important;
+  background: rgba(51, 65, 85, 0.8);
+  box-shadow: inset 0 1px 3px rgba(2, 6, 23, 0.38);
+  transform: none !important;
+  transition:
+    background-color 240ms cubic-bezier(0.16, 1, 0.3, 1),
+    border-color 240ms cubic-bezier(0.16, 1, 0.3, 1),
+    box-shadow 240ms cubic-bezier(0.16, 1, 0.3, 1),
+    opacity 180ms ease;
+}
+
+.device-dna-edition-shell > header .live-mode-switch:hover,
+.device-dna-edition-shell > header .live-mode-switch:active {
+  transform: none !important;
+}
+
+.device-dna-edition-shell > header .live-mode-switch:hover {
+  border-color: rgba(148, 163, 184, 0.78);
+  background: rgba(71, 85, 105, 0.88);
+}
+
+.device-dna-edition-shell > header .live-mode-switch:focus-visible {
+  outline: 2px solid rgba(34, 211, 238, 0.72);
+  outline-offset: 3px;
+}
+
+.device-dna-edition-shell > header .live-mode-switch[data-running="true"] {
+  border-color: rgba(52, 211, 153, 0.72);
+  background: rgba(16, 185, 129, 0.32);
+  box-shadow:
+    inset 0 1px 3px rgba(2, 44, 34, 0.36),
+    0 0 16px rgba(16, 185, 129, 0.12);
+}
+
+.device-dna-edition-shell > header .live-mode-switch[data-running="true"]:hover {
+  border-color: rgba(110, 231, 183, 0.86);
+  background: rgba(16, 185, 129, 0.4);
+}
+
+.device-dna-edition-shell > header .live-mode-switch[data-locked="true"] {
+  border-color: rgba(71, 85, 105, 0.7);
+  background: rgba(30, 41, 59, 0.78);
+  opacity: 0.68;
+}
+
+.device-dna-edition-shell > header .live-mode-switch[data-locked="true"]:hover {
+  opacity: 0.86;
+}
+
+.device-dna-edition-shell > header .live-mode-switch-knob {
+  top: 3px;
+  left: 3px;
+  width: 22px;
+  height: 22px;
+  background: #94a3b8;
+  box-shadow: 0 2px 5px rgba(2, 6, 23, 0.45);
+  transform: translateX(0);
+  transition:
+    transform 260ms cubic-bezier(0.16, 1, 0.3, 1),
+    background-color 220ms ease,
+    box-shadow 220ms ease;
+}
+
+.device-dna-edition-shell > header .live-mode-switch[data-running="true"] .live-mode-switch-knob {
+  background: #a7f3d0;
+  box-shadow:
+    0 2px 5px rgba(2, 44, 34, 0.42),
+    0 0 9px rgba(110, 231, 183, 0.55);
+  transform: translateX(20px);
+}
+
+.device-dna-edition-shell > header .live-mode-switch[data-locked="true"] .live-mode-switch-knob {
+  background: #64748b;
+}
+
+.device-dna-edition-shell > header .live-mode-recording {
+  min-width: 0;
+  max-width: 72px;
+  margin-right: 8px;
+  overflow: hidden;
+  white-space: nowrap;
+  opacity: 1;
+  transform: translateX(0) scale(1);
+  transform-origin: right center;
+  transition:
+    max-width 190ms cubic-bezier(0.16, 1, 0.3, 1),
+    margin-right 190ms cubic-bezier(0.16, 1, 0.3, 1),
+    opacity 140ms ease,
+    transform 190ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.device-dna-edition-shell > header .live-mode-recording[data-presence="entering"],
+.device-dna-edition-shell > header .live-mode-recording[data-presence="exiting"] {
+  max-width: 0;
+  margin-right: 0;
+  opacity: 0;
+  transform: translateX(5px) scale(0.94);
+}
+
+.device-dna-edition-shell > header .live-mode-activity-chip {
+  min-width: 0 !important;
+  min-height: 32px !important;
+  max-width: 112px;
+  margin-left: 8px;
+  padding: 0 9px !important;
+  overflow: hidden;
+  white-space: nowrap;
+  opacity: 1;
+  transform: translateX(0) scale(1);
+  transform-origin: left center;
+  transition:
+    max-width 210ms cubic-bezier(0.16, 1, 0.3, 1),
+    margin-left 210ms cubic-bezier(0.16, 1, 0.3, 1),
+    padding 210ms cubic-bezier(0.16, 1, 0.3, 1),
+    opacity 150ms ease,
+    transform 210ms cubic-bezier(0.16, 1, 0.3, 1),
+    color 160ms ease,
+    background-color 180ms ease,
+    border-color 180ms ease;
+}
+
+.device-dna-edition-shell > header .live-mode-activity-chip[data-presence="entering"],
+.device-dna-edition-shell > header .live-mode-activity-chip[data-presence="exiting"] {
+  max-width: 0;
+  margin-left: 0;
+  padding-right: 0 !important;
+  padding-left: 0 !important;
+  border-color: transparent;
+  opacity: 0;
+  pointer-events: none;
+  transform: translateX(-5px) scale(0.96);
+}
+
+.device-dna-edition-shell > header .live-mode-activity-popover {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+  transform-origin: top right;
+  transition:
+    opacity 170ms ease,
+    transform 220ms cubic-bezier(0.16, 1, 0.3, 1),
+    border-color 180ms ease,
+    box-shadow 220ms ease;
+  will-change: opacity, transform;
+}
+
+.device-dna-edition-shell > header .live-mode-activity-popover[data-presence="entering"],
+.device-dna-edition-shell > header .live-mode-activity-popover[data-presence="exiting"] {
+  opacity: 0;
+  pointer-events: none;
+  transform: translateY(-7px) scale(0.975);
+}
+
+.device-dna-edition-shell aside {
+  transition: width 240ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+.device-dna-edition-shell aside.w-56 { width: 13rem !important; }
+.device-dna-edition-shell aside.w-16 { width: 4.5rem !important; }
+.device-dna-edition-shell aside nav { padding: 10px !important; }
+.device-dna-edition-shell aside nav > div[style] { width: 3px !important; }
+.device-dna-edition-shell .sidebar-item-v2 {
+  min-height: 48px;
+  gap: 13px;
+  margin-bottom: 4px;
+  padding: 0 13px;
+  border-radius: 13px;
+  font-size: 15px;
+  transition:
+    transform 160ms cubic-bezier(0.16, 1, 0.3, 1),
+    color 160ms,
+    background-color 220ms,
+    border-color 220ms,
+    box-shadow 220ms;
+}
+.device-dna-edition-shell .sidebar-item-v2 > span:first-child {
+  display: inline-flex;
+  width: 24px;
+  height: 24px;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+}
+.device-dna-edition-shell .sidebar-item-v2 > span:first-child svg {
+  width: 21px !important;
+  height: 21px !important;
+}
+.device-dna-edition-shell .sidebar-item-v2 > .text-sm { font-size: 15px !important; }
+.device-dna-edition-shell .sidebar-item-v2:hover:not(.cursor-not-allowed) { transform: translateX(2px); }
+.device-dna-edition-shell .sidebar-item-v2:active:not(.cursor-not-allowed) { transform: translateX(2px) scale(0.985); }
+.device-dna-edition-shell .sidebar-item-v2[aria-disabled="true"] { cursor: not-allowed; }
+.device-dna-edition-shell .sidebar-item-v2.dna-nav-item::after { display: none; }
+.device-dna-edition-shell .sidebar-item-v2.dna-nav-item { overflow: visible; }
+.device-dna-edition-shell .sidebar-item-v2.dna-nav-item > span.rounded-full {
+  min-width: 28px;
+  min-height: 22px;
+  padding: 3px 6px;
+  font-size: 10px !important;
+  line-height: 1;
+}
+.device-dna-edition-shell aside > div:last-child > button:last-of-type {
+  min-height: 44px;
+  transition: color 160ms, background-color 220ms;
+}
+.device-dna-edition-shell aside > div:last-child > div:last-child {
+  padding-bottom: 13px;
+  font-size: 12px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root:not([data-motion="full"]) .device-dna-edition-shell > header button:not([role="switch"]),
+  :root:not([data-motion="full"]) .device-dna-edition-shell aside,
+  :root:not([data-motion="full"]) .device-dna-edition-shell .sidebar-item-v2 { transition-duration: 0.01ms !important; }
+  :root:not([data-motion="full"]) .device-dna-edition-shell > header button:not([role="switch"]):hover,
+  :root:not([data-motion="full"]) .device-dna-edition-shell .sidebar-item-v2:hover { transform: none !important; }
+}
+:root[data-motion="reduced"] .device-dna-edition-shell > header button:not([role="switch"]),
+:root[data-motion="reduced"] .device-dna-edition-shell aside,
+:root[data-motion="reduced"] .device-dna-edition-shell .sidebar-item-v2 { transition-duration: 0.01ms !important; }
+
+
+/* Review follow-up: larger chrome labels and complete reduced-motion coverage */
+.device-dna-edition-shell > header button:not([role="switch"]) { min-width: 38px; min-height: 38px; }
+.device-dna-edition-shell > header button[title*="Build Week"] { font-size: 11px !important; }
+.device-dna-edition-shell .sidebar-item-v2.dna-nav-item > span.rounded-full { font-size: 11px !important; }
+@media (prefers-reduced-motion: reduce) {
+  :root:not([data-motion="full"]) .device-dna-edition-shell aside nav > div[style],
+  :root:not([data-motion="full"]) .device-dna-edition-shell .transition-transform {
+    transition: none !important;
+    animation: none !important;
+  }
+}
+:root[data-motion="reduced"] .device-dna-edition-shell aside nav > div[style],
+:root[data-motion="reduced"] .device-dna-edition-shell .transition-transform {
+  transition: none !important;
+  animation: none !important;
+}
+
+/* Final readability floor for custom-edition chrome labels. */
+.device-dna-edition-shell > header button[title*="Build Week"],
+.device-dna-edition-shell .sidebar-item-v2.dna-nav-item > span.rounded-full,
+.device-dna-edition-shell aside > div:last-child > div:last-child {
+  font-size: 13px !important;
+}
+
+
+/* Motion preferences also apply to the custom LIVE presence system. */
+@media (prefers-reduced-motion: reduce) {
+  :root:not([data-motion="full"]) .device-dna-edition-shell > header .live-mode-switch,
+  :root:not([data-motion="full"]) .device-dna-edition-shell > header .live-mode-switch-knob,
+  :root:not([data-motion="full"]) .device-dna-edition-shell > header .live-mode-recording,
+  :root:not([data-motion="full"]) .device-dna-edition-shell > header .live-mode-activity-chip,
+  :root:not([data-motion="full"]) .device-dna-edition-shell > header .live-mode-activity-popover {
+    transition-duration: 0.01ms !important;
+  }
+  :root:not([data-motion="full"]) .device-dna-edition-shell > header .live-mode-recording .animate-ping,
+  :root:not([data-motion="full"]) .device-dna-edition-shell > header .live-mode-activity-popover .animate-pulse {
+    animation: none !important;
+  }
+}
+
+:root[data-motion="reduced"] .device-dna-edition-shell > header .live-mode-switch,
+:root[data-motion="reduced"] .device-dna-edition-shell > header .live-mode-switch-knob,
+:root[data-motion="reduced"] .device-dna-edition-shell > header .live-mode-recording,
+:root[data-motion="reduced"] .device-dna-edition-shell > header .live-mode-activity-chip,
+:root[data-motion="reduced"] .device-dna-edition-shell > header .live-mode-activity-popover {
+  transition-duration: 0.01ms !important;
+}
+:root[data-motion="reduced"] .device-dna-edition-shell > header .live-mode-recording .animate-ping,
+:root[data-motion="reduced"] .device-dna-edition-shell > header .live-mode-activity-popover .animate-pulse {
+  animation: none !important;
+}
+
+.device-dna-edition-shell .sidebar-collapse-toggle {
+  width: calc(100% - 16px);
+  min-height: 42px;
+  margin: 5px 8px 6px;
+  border: 1px solid rgba(148, 163, 184, 0.09);
+  border-radius: 12px;
+  color: #8492a6;
+  background: rgba(255, 255, 255, 0.018);
+  transition:
+    color 160ms ease,
+    border-color 180ms ease,
+    background-color 180ms ease,
+    box-shadow 180ms ease;
+}
+.device-dna-edition-shell .sidebar-collapse-toggle:hover {
+  border-color: rgba(167, 139, 250, 0.22);
+  color: #e2e8f0;
+  background: rgba(124, 58, 237, 0.075);
+  box-shadow: inset 0 1px rgba(255, 255, 255, 0.035);
+}
+.device-dna-edition-shell .sidebar-collapse-toggle:focus-visible {
+  outline: 2px solid rgba(103, 232, 249, 0.72);
+  outline-offset: 2px;
+}
+.device-dna-edition-shell aside.w-16 .sidebar-collapse-toggle {
+  width: 44px;
+  margin-inline: auto;
+  padding-inline: 0;
+}

@@ -1,0 +1,29 @@
+# Dependencies and generated output
+node_modules/
+dist/
+dist-*/
+coverage/
+test-results/
+playwright-report/
+*.log
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+*.pfx
+*.p12
+*.pem
+*.key
+
+# Editors and operating systems
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Large release/media artifacts belong in GitHub Releases or YouTube
+*.exe
+*.msi
+*.mp4
+*.mov

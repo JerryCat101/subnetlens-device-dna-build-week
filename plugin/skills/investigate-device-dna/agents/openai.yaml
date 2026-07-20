@@ -1,0 +1,13 @@
+interface:
+  display_name: "Investigate Device DNA"
+  short_description: "Investigate unknown devices with safe local probes"
+  brand_color: "#22D3EE"
+  default_prompt: "Use $investigate-device-dna to investigate the active unknown device with privacy-safe evidence."
+
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "subnetlens-device-dna"
+      description: "Local Subnetlens Device DNA investigation service"
+      transport: "streamable_http"
+      url: "http://127.0.0.1:43117/mcp"
